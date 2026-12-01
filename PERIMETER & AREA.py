@@ -27,6 +27,7 @@ while True:
             print('Area: ',(p * (p - at) * (p - bt) * (p - ct)) ** 0.5)
         else:
             print(f"{RED}Error: A triangle with these sides cannot exist!{RESET}")
+            continue
     if start == r:
         try:
             ar = int(input("Enter the first side of rectangle: "))
